@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAZE | AI Terminal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="brand">FAZE_v1.0</div>
+            <div class="sidebar-content">
+                <div class="history-item">> New Session</div>
+                <div class="history-item">> System: ONLINE</div>
+                <div class="history-item">> Host: GitHub Pages</div>
+            </div>
+        </aside>
+
+        <main class="chat-interface">
+            <div id="chat-box" class="chat-box">
+                <div class="message bot-message">
+                    <div class="avatar">[AI]</div>
+                    <div class="content">System initialized. Awaiting input...</div>
+                </div>
+            </div>
+
+            <div class="input-area">
+                <div class="input-wrapper">
+                    <input type="text" id="user-input" placeholder="Type command..." autocomplete="off">
+                    <button id="send-btn">EXECUTE</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
